@@ -1,4 +1,4 @@
- 💱 Currency Converter
+xx 💱 Currency Converter
 
 A simple Currency Converter web application built using HTML, CSS, and JavaScript.
 
@@ -37,7 +37,8 @@ currency-converter/
 
 No installation required.
 
-📸 Screenshot
+<img width="586" height="445" alt="image" src="https://github.com/user-attachments/assets/5c9f7f2b-7c16-415c-b9a0-53c121d66ddc" />
+
 
 (Add a screenshot here later.)
 
